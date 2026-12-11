@@ -1,6 +1,6 @@
 Software Engineer/ SRE
 
-Python, Go, Linux, Networking, Kubernetes, CI/CD, Observability, Databases, Performance
+Python, Go, Linux, Networking, Kubernetes, CI/CD, Observability
 
 Reach out to me on LinkedIn! https://www.linkedin.com/in/braxtondiaz/
 
